@@ -1,5 +1,5 @@
 # Android AI Bot (Motion Detector & State Machine)
- 
+
 ## 🤖 Project Overview
 This Python bot plays a casual Android game by analyzing screen input (screenshots) and sending commands (taps/swipes) via ADB (Android Debug Bridge). It uses OpenCV for computer vision, template matching for state management, and motion detection for real-time gameplay.
 
@@ -14,7 +14,7 @@ This Python bot plays a casual Android game by analyzing screen input (screensho
 * Python 3.x
 * ADB (Android Debug Bridge) installed and added to your system PATH.
 * An Android emulator or physical device with USB debugging enabled.
- 
+
 ### 2. Install Python Dependencies
 In your project directory, run:
 ```bash
