@@ -1,0 +1,11 @@
+# Python Virtual Environment
+venv/
+.venv/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Security/Local Config Files
+adb_helpers.py
+temp*.png
